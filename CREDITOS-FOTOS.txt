@@ -1,4 +1,5 @@
 Fachada e foto noturna: publicadas pela loja no Perfil da Empresa no Google.
-Bebidas: Unsplash (licença Unsplash). Códigos: g1-uTCmZGKc, nZvTEtAc024, 6iWUvNwKPSY, Sk2o7DVmYyE, nCxCBnK6UKQ,
-knd7VOzW_bQ, KikhsHzIO9o, QVvq5VvMlU4, KKv5cgmhyRg, f54dnkSRSMc, Qvnohn4GyJA, edBR3b2JAuA, tvD7W6yXI1I,
-3UyByQeuU1E, AW8EmBf_V5o, ucYbmTBNFyI, ZQ568s1d7_o. Página de cada foto: https://unsplash.com/photos/<código>
+Bebidas: Unsplash (licença Unsplash). Página de cada foto: https://unsplash.com/photos/<código>
+pil g1-uTCmZGKc | lng Sk2o7DVmYyE | whi QVvq5VvMlU4 | gin knd7VOzW_bQ | tin KKv5cgmhyRg
+col Qvnohn4GyJA | ene 6iWUvNwKPSY | agu edBR3b2JAuA | gel tvD7W6yXI1I | car 3UyByQeuU1E
+Ícones: Font Awesome Free.
